@@ -501,6 +501,14 @@
               <li class="step-card">
                 <span class="step-num">4</span>
                 <div>
+                  <div class="step-title">Hide or show the launcher pill on startup</div>
+                  <div class="step-body">Right-click the pill → <strong>Hide pill (don't show on startup)</strong>, toggle <strong>Dev Chat → Options ▾ → Show Annotate / Dev Chat pill on startup</strong>, or run <strong>Hide/Show Annotate / Dev Chat Pill on Startup</strong> in <kbd>Ctrl</kbd>+<kbd>K</kbd>. Persisted as <code>devFeedbackShowPillOnStartup</code> in <code>Mudlet.ini</code>; <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>A</kbd> and <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>D</kbd> still work anytime.</div>
+                </div>
+              </li>
+            
+              <li class="step-card">
+                <span class="step-num">5</span>
+                <div>
                   <div class="step-title">Exclude at compile time if desired</div>
                   <div class="step-body">Configure with <code>-DWITH_DEV_FEEDBACK_TOOLS=OFF</code> to omit <code>DevFeedbackTools</code> and all hooks cleanly.</div>
                 </div>
@@ -512,7 +520,7 @@
     <section class="guide-section">
       <h2>Shortcuts, Flags &amp; Keys Reference</h2>
       <table class="ref-table">
-        <tbody><tr><td class="sc-key"><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>A</kbd></td><td>Start Visual Annotation Overlay on the active window</td></tr><tr><td class="sc-key"><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>D</kbd></td><td>Open / focus Dev Chat Studio</td></tr><tr><td class="sc-key"><kbd>1</kbd>–<kbd>6</kbd> · <kbd>T</kbd> · <kbd>Ctrl</kbd>+<kbd>Z</kbd></td><td>Overlay tools (Pen, Box, Arrow, Pin, Select/HUD, Text), Label last shape, Undo</td></tr><tr><td class="sc-key"><kbd>Ctrl</kbd>+Hover (overlay)</td><td>Peek Live Widget Property / QSS / source HUD in any drawing tool</td></tr><tr><td class="sc-key"><code>-DWITH_DEV_FEEDBACK_TOOLS=OFF</code></td><td>CMake flag to disable Dev Chat & Annotate at build time</td></tr></tbody>
+        <tbody><tr><td class="sc-key"><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>A</kbd></td><td>Start Visual Annotation Overlay on the active window</td></tr><tr><td class="sc-key"><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>D</kbd></td><td>Open / focus Dev Chat Studio</td></tr><tr><td class="sc-key"><kbd>1</kbd>–<kbd>6</kbd> · <kbd>T</kbd> · <kbd>Ctrl</kbd>+<kbd>Z</kbd></td><td>Overlay tools (Pen, Box, Arrow, Pin, Select/HUD, Text), Label last shape, Undo</td></tr><tr><td class="sc-key"><kbd>Ctrl</kbd>+Hover (overlay)</td><td>Peek Live Widget Property / QSS / source HUD in any drawing tool</td></tr><tr><td class="sc-key"><code>devFeedbackShowPillOnStartup</code></td><td><code>Mudlet.ini</code> boolean controlling whether the Annotate / Dev Chat pill shows on launch</td></tr><tr><td class="sc-key"><code>-DWITH_DEV_FEEDBACK_TOOLS=OFF</code></td><td>CMake flag to disable Dev Chat & Annotate at build time</td></tr></tbody>
       </table>
     </section>
 
